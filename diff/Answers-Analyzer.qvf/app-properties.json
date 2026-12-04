@@ -1,9 +1,9 @@
 {
-  "qTitle": "Answers Analyzer v1.1.0",
+  "qTitle": "Answers Analyzer v1.2.0",
   "qThumbnail": {
     "qUrl": "/api/v1/apps/<appId>/media/files/Answers_Analyzer_Thumbnail.png"
   },
-  "description": "The Answers Analyzer provides a comprehensive dashboard to analyze Qlik Answers metadata across a Qlik Cloud tenant.\n\nCreated by Daniel Pilla, Master Principal Analytics Platform Architect, Qlik\n\n{v1.1.0}",
+  "description": "LEGACY: covers only legacy Qlik Answers knowledgebases and assistants on unstructured data. For current Qlik Answers or the Qlik MCP server, use the AI Analyzer: https://github.com/qlik-oss/qlik-cloud-ai-analyzer\n\nThe Answers Analyzer provides a comprehensive dashboard to analyze Qlik Answers metadata across a Qlik Cloud tenant.\n\nCreated by Daniel Pilla, Master Principal Analytics Platform Architect, Qlik\n\n{v1.2.0}",
   "qUsage": "ANALYTICS",
   "published": false,
   "hassectionaccess": false
