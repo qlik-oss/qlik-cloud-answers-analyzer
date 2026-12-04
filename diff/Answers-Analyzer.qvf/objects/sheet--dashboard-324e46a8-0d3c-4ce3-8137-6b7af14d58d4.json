@@ -16,95 +16,123 @@
       }
     },
     "columns": 48,
-    "rows": 24,
+    "rows": 25,
     "cells": [
       {
         "name": "7287d6db-d463-46d4-8034-15d7acb45301",
         "type": "sn-layout-container",
         "col": 12,
-        "row": 1,
+        "row": 2,
         "colspan": 12,
         "rowspan": 3,
         "bounds": {
-          "y": 4.166666666666666,
+          "y": 8.0,
           "x": 25,
           "width": 25,
-          "height": 12.5
+          "height": 12.0
         }
       },
       {
         "name": "e83ea9d9-bb28-4a7f-a29c-9db128c2d41b",
         "type": "sn-layout-container",
         "col": 24,
-        "row": 1,
+        "row": 2,
         "colspan": 12,
         "rowspan": 3,
         "bounds": {
-          "y": 4.166666666666666,
+          "y": 8.0,
           "x": 50,
           "width": 25,
-          "height": 12.5
+          "height": 12.0
         }
       },
       {
         "name": "49ca82ec-c682-4134-b26c-e5fe275d4348",
         "type": "sn-layout-container",
         "col": 0,
-        "row": 1,
+        "row": 2,
         "colspan": 12,
         "rowspan": 3,
         "bounds": {
-          "y": 4.166666666666666,
+          "y": 8.0,
           "x": 0,
           "width": 25,
-          "height": 12.5
+          "height": 12.0
         }
       },
       {
         "name": "9fc40e8b-81ff-4917-8630-64f556e30547",
         "type": "sn-layout-container",
         "col": 0,
-        "row": 4,
+        "row": 5,
         "colspan": 24,
         "rowspan": 8,
         "bounds": {
-          "y": 16.666666666666664,
+          "y": 20.0,
           "x": 0,
           "width": 50,
-          "height": 33.33333333333333
+          "height": 32.0
         }
       },
       {
         "name": "3d0faeee-7e29-46a7-84cd-3dd2b045b727",
         "type": "sn-layout-container",
         "col": 24,
-        "row": 4,
+        "row": 5,
         "colspan": 24,
         "rowspan": 8,
         "bounds": {
-          "y": 16.666666666666664,
+          "y": 20.0,
           "x": 50,
           "width": 50,
-          "height": 33.33333333333333
+          "height": 32.0
         }
       },
       {
         "name": "00badc36-c964-45bd-8645-a4340e30a892",
         "type": "sn-layout-container",
         "col": 0,
-        "row": 12,
+        "row": 13,
         "colspan": 48,
         "rowspan": 12,
         "bounds": {
-          "y": 50,
+          "y": 52.0,
           "x": 0,
           "width": 100,
-          "height": 50
+          "height": 48.0
         }
       },
       {
         "name": "9e4868c1-ad21-4655-863c-012a6dc535cd",
         "type": "sn-layout-container",
+        "col": 0,
+        "row": 1,
+        "colspan": 48,
+        "rowspan": 1,
+        "bounds": {
+          "y": 4.0,
+          "x": 0,
+          "width": 100,
+          "height": 4.0
+        }
+      },
+      {
+        "name": "mYppTp",
+        "type": "sn-layout-container",
+        "col": 36,
+        "row": 2,
+        "colspan": 12,
+        "rowspan": 3,
+        "bounds": {
+          "y": 8.0,
+          "x": 75,
+          "width": 25,
+          "height": 12.0
+        }
+      },
+      {
+        "name": "legacy-notice-dashboard",
+        "type": "sn-text",
         "col": 0,
         "row": 0,
         "colspan": 48,
@@ -113,25 +141,11 @@
           "y": 0,
           "x": 0,
           "width": 100,
-          "height": 4.166666666666666
-        }
-      },
-      {
-        "name": "mYppTp",
-        "type": "sn-layout-container",
-        "col": 36,
-        "row": 1,
-        "colspan": 12,
-        "rowspan": 3,
-        "bounds": {
-          "y": 4.166666666666666,
-          "x": 75,
-          "width": 25,
-          "height": 12.5
+          "height": 4.0
         }
       }
     ],
-    "customRowBase": 24,
+    "customRowBase": 25,
     "gridResolution": "customrows",
     "layoutOptions": {
       "mobileLayout": "LIST"
@@ -1531,19 +1545,6 @@
               "qValueExpression": {
                 "qExpr": "=If('$(vDashboardContainer3)'='Document Detail',1,0)"
               }
-            }
-          },
-          {
-            "childRefId": "pESQFdrz",
-            "label": "Multi KPI",
-            "bounds": {
-              "height": 66.34004,
-              "width": 20.39364,
-              "x": 38.764604332344206,
-              "y": 18.64596062953995
-            },
-            "condition": {
-              "qValueExpression": {}
             }
           }
         ],
@@ -9597,216 +9598,6 @@
         {
           "qProperty": {
             "qInfo": {
-              "qId": "758efbff-148a-4fd7-9a8e-a68319d1da3f",
-              "qType": "qlik-multi-kpi"
-            },
-            "qMetaDef": {},
-            "qHyperCubeDef": {
-              "qDimensions": [],
-              "qMeasures": [
-                {
-                  "qDef": {
-                    "qTags": [],
-                    "qGrouping": "N",
-                    "qDef": "=1",
-                    "qNumFormat": {
-                      "qType": "U",
-                      "qnDec": 10,
-                      "qUseThou": 0
-                    },
-                    "qAccumulate": 0,
-                    "qActiveExpression": 0,
-                    "qExpressions": [],
-                    "autoSort": true,
-                    "cId": "kfyEEx",
-                    "numFormatFromTemplate": true,
-                    "autoFormatTemplate": "0A",
-                    "labelColor": {
-                      "index": 14,
-                      "color": "#000000"
-                    },
-                    "conditionalValueColor": false,
-                    "valueColor": {
-                      "index": 6,
-                      "color": "#4477aa"
-                    },
-                    "useLink": false,
-                    "kpiLink": "",
-                    "hideLabel": false,
-                    "hideValue": false,
-                    "groupByDimension": false,
-                    "groupByDimensionValue": "",
-                    "ovParams": false,
-                    "size": " ",
-                    "labelOrientation": "",
-                    "labelOrder": "first",
-                    "fontStyles": "",
-                    "textAlignment": "center",
-                    "valueIcon": "",
-                    "iconPosition": "label",
-                    "iconOrder": "first",
-                    "iconSize": "",
-                    "infographic": false,
-                    "embeddedItem": ""
-                  },
-                  "qSortBy": {
-                    "qSortByNumeric": -1,
-                    "qSortByLoadOrder": 1,
-                    "qExpression": {}
-                  },
-                  "qAttributeExpressions": [
-                    {
-                      "qAttribute": true
-                    }
-                  ],
-                  "qAttributeDimensions": [],
-                  "qCalcCond": {},
-                  "qCalcCondition": {
-                    "qCond": {},
-                    "qMsg": {}
-                  },
-                  "qTrendLines": [],
-                  "qMiniChartDef": {
-                    "qSortBy": {
-                      "qExpression": {}
-                    },
-                    "qOtherTotalSpec": {
-                      "qOtherMode": "OTHER_OFF",
-                      "qOtherCounted": {},
-                      "qOtherLimit": {},
-                      "qOtherLimitMode": "OTHER_GT_LIMIT",
-                      "qForceBadValueKeeping": true,
-                      "qApplyEvenWhenPossiblyWrongResult": true,
-                      "qOtherSortMode": "OTHER_SORT_DESCENDING",
-                      "qTotalMode": "TOTAL_OFF",
-                      "qReferencedExpression": {}
-                    },
-                    "qMaxNumberPoints": -1,
-                    "qAttributeExpressions": []
-                  },
-                  "sheetLink": ""
-                }
-              ],
-              "qInterColumnSortOrder": [
-                0
-              ],
-              "qInitialDataFetch": [
-                {
-                  "qLeft": 0,
-                  "qTop": 0,
-                  "qWidth": 16,
-                  "qHeight": 80
-                }
-              ],
-              "qReductionMode": "N",
-              "qMode": "S",
-              "qPseudoDimPos": -1,
-              "qNoOfLeftDims": -1,
-              "qMaxStackedCells": 5000,
-              "qCalcCond": {},
-              "qTitle": {},
-              "qCalcCondition": {
-                "qCond": {},
-                "qMsg": {}
-              },
-              "qColumnOrder": [],
-              "qExpansionState": [],
-              "qDynamicScript": [],
-              "qLayoutExclude": {
-                "qHyperCubeDef": {
-                  "qDimensions": [],
-                  "qMeasures": [],
-                  "qInterColumnSortOrder": [],
-                  "qInitialDataFetch": [],
-                  "qReductionMode": "N",
-                  "qMode": "S",
-                  "qPseudoDimPos": -1,
-                  "qNoOfLeftDims": -1,
-                  "qMaxStackedCells": 5000,
-                  "qCalcCond": {},
-                  "qTitle": {},
-                  "qCalcCondition": {
-                    "qCond": {},
-                    "qMsg": {}
-                  },
-                  "qColumnOrder": [],
-                  "qExpansionState": [],
-                  "qDynamicScript": []
-                }
-              }
-            },
-            "script": "",
-            "showTitles": true,
-            "title": "",
-            "subtitle": "",
-            "footnote": "",
-            "disableNavMenu": false,
-            "showDetails": true,
-            "showDetailsExpression": false,
-            "components": null,
-            "options": {
-              "dimShowAs": "segment",
-              "dimDivideBy": "auto",
-              "dimensionsOrientation": "horizontal",
-              "dimLabelOrientation": "top attached",
-              "dimLabelSize": "",
-              "dimHideLabels": false,
-              "dimCenteredLabels": true,
-              "dimHideBorders": false,
-              "dimHideInternalBorders": false,
-              "labelOrientation": "",
-              "labelOrder": "first",
-              "size": "normal",
-              "divideBy": "one",
-              "backgroundColor": {
-                "index": 0,
-                "color": "#ffffff"
-              },
-              "verticalAlign": "center-aligned-items",
-              "styles": ".cell .null-value .value {\n    color: #ffffff !important;\n    background: #ffffff !important;\n}\n\n.qv-pt .cell.null-value {\n    background-color: #ffffff;\n}\n\n.qv-st-data-cell-null-value {\n    background-color: #ffffff !important;\n    left: -99999px !important;\n    position: relative !important;\n}\n\n.qv-object-qlik-multi-kpi {\n    display: none;\n}\n\n.qv-object-qlik-variable-input {\n    border: none !important;\n}\n\n.qv-object-qlik-variable-input .qv-inner-object {\n\tbackground-color: transparent !important;\n}"
-            },
-            "visualization": "qlik-multi-kpi",
-            "version": 1.4,
-            "extensionMeta": {
-              "translationKey": "",
-              "icon": "kpi",
-              "iconChar": "puzzle",
-              "isLibraryItem": true,
-              "visible": true,
-              "IconDefinition": {},
-              "name": "Multi KPI",
-              "description": "A tiled chart that shows one KPI per dimension value and measure.\nVersion: 0.127.0",
-              "template": "qlik-multi-kpi",
-              "iconPath": "M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z",
-              "isThirdParty": true,
-              "type": "visualization",
-              "version": "0.127.0",
-              "preview": "multikpi.png",
-              "keywords": "qlik-sense, visualization",
-              "author": "Alexander Nerush \u003cale.nerush@gmail.com\u003e",
-              "homepage": "https://github.com/alner/qsSimpleKPI",
-              "license": "MIT",
-              "repository": "https://github.com/alner/qsSimpleKPI",
-              "dependencies": {
-                "qlik-sense": "\u003e=5.5.x"
-              },
-              "bundle": {
-                "id": "qlik-visualization-bundle",
-                "name": "Qlik Visualization bundle",
-                "description": "This is a set of supported objects that expands the visualization capabilities of Qlik Sense. These can be used in addition to the objects found under 'Charts'. For support conditions and limitations, see the documentation."
-              },
-              "installer": "QlikExtensionBundler",
-              "folder": "_visualization-bundle",
-              "previewIconURL": "https://cdn.qlikcloud.com/qmfe/sense-client/8.274.0/_visualization-bundle/qlik-multi-kpi/multikpi.png"
-            },
-            "appId": "fdd8f511-5889-4f5a-b7ef-66f964f00865",
-            "childRefId": "pESQFdrz"
-          },
-          "qChildren": []
-        },
-        {
-          "qProperty": {
-            "qInfo": {
               "qId": "7b14d02c-d296-45cd-8fb8-2c575cb25f74",
               "qType": "action-button"
             },
@@ -13096,7 +12887,7 @@
                       "qExpr": "Date('$(vMaxThreadInteractionDate)')\u003c\u003eDate(Floor(MonthEnd('$(vMaxThreadInteractionDate)')))"
                     }
                   },
-                  "label": "Forecast →",
+                  "label": "Forecast \u2192",
                   "showLabel": true,
                   "refLineExpr": {
                     "value": {
@@ -24341,6 +24132,119 @@
           "qChildren": []
         }
       ]
+    },
+    {
+      "qProperty": {
+        "qInfo": {
+          "qId": "legacy-notice-dashboard",
+          "qType": "sn-text"
+        },
+        "qMetaDef": {},
+        "qHyperCubeDef": {
+          "qDimensions": [],
+          "qMeasures": [],
+          "qInterColumnSortOrder": [],
+          "qSuppressMissing": true,
+          "qInitialDataFetch": [
+            {
+              "qLeft": 0,
+              "qTop": 0,
+              "qWidth": 500,
+              "qHeight": 10
+            }
+          ],
+          "qReductionMode": "N",
+          "qMode": "S",
+          "qPseudoDimPos": -1,
+          "qNoOfLeftDims": -1,
+          "qMaxStackedCells": 5000,
+          "qCalcCond": {},
+          "qTitle": {},
+          "qCalcCondition": {
+            "qCond": {},
+            "qMsg": {}
+          },
+          "qColumnOrder": [],
+          "qExpansionState": [],
+          "qDynamicScript": [],
+          "qLayoutExclude": {
+            "qHyperCubeDef": {
+              "qDimensions": [],
+              "qMeasures": [],
+              "qInterColumnSortOrder": [],
+              "qInitialDataFetch": [],
+              "qReductionMode": "N",
+              "qMode": "S",
+              "qPseudoDimPos": -1,
+              "qNoOfLeftDims": -1,
+              "qMaxStackedCells": 5000,
+              "qCalcCond": {},
+              "qTitle": {},
+              "qCalcCondition": {
+                "qCond": {},
+                "qMsg": {}
+              },
+              "qColumnOrder": [],
+              "qExpansionState": [],
+              "qDynamicScript": []
+            }
+          }
+        },
+        "script": "",
+        "showTitles": false,
+        "title": "",
+        "subtitle": "",
+        "footnote": "",
+        "disableNavMenu": true,
+        "showDetails": true,
+        "showDetailsExpression": false,
+        "components": [
+          {
+            "key": "general",
+            "bgColor": {
+              "color": {
+                "index": -1,
+                "color": "#FFF4E5",
+                "alpha": 1
+              }
+            },
+            "borderWidth": "0px",
+            "borderRadius": "0px",
+            "shadow": {
+              "boxShadow": "none"
+            }
+          }
+        ],
+        "visualization": "sn-text",
+        "version": "1.1.6",
+        "text": "{\"root\":{\"children\":[{\"children\":[{\"detail\":0,\"format\":1,\"mode\":\"normal\",\"style\":\"color: #3B2A00; font-size: 12px;\",\"text\":\"Legacy app:\",\"type\":\"text\",\"version\":1},{\"detail\":0,\"format\":0,\"mode\":\"normal\",\"style\":\"color: #3B2A00; font-size: 12px;\",\"text\":\" this app covers only legacy Qlik Answers knowledgebases and assistants on unstructured data. For the current Qlik Answers (structured and unstructured) or the Qlik MCP server, use the AI Analyzer: \",\"type\":\"text\",\"version\":1},{\"children\":[{\"detail\":0,\"format\":0,\"mode\":\"normal\",\"style\":\"color: #7A4A00; font-size: 12px;\",\"text\":\"https://github.com/qlik-oss/qlik-cloud-ai-analyzer\",\"type\":\"text\",\"version\":1}],\"direction\":\"ltr\",\"format\":\"\",\"indent\":0,\"type\":\"link\",\"version\":1,\"rel\":\"noreferrer\",\"target\":\"_blank\",\"title\":null,\"url\":\"https://github.com/qlik-oss/qlik-cloud-ai-analyzer\"}],\"direction\":\"ltr\",\"format\":\"\",\"indent\":0,\"type\":\"paragraph\",\"version\":1}],\"direction\":\"ltr\",\"format\":\"\",\"indent\":0,\"type\":\"root\",\"version\":1}}",
+        "fontsUsed": [],
+        "extensionMeta": {
+          "translationKey": "",
+          "icon": "text-object",
+          "iconChar": "puzzle",
+          "isLibraryItem": true,
+          "visible": true,
+          "IconDefinition": {},
+          "name": "Text",
+          "description": "Display text, links, and measures. Add tables with rows and columns. Format and color the text. Add background image and color.",
+          "template": "sn-text",
+          "iconPath": "M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z",
+          "isThirdParty": true,
+          "version": "1.1.6",
+          "author": "QlikTech International AB",
+          "type": "visualization",
+          "supernova": true,
+          "bundle": {
+            "id": "qlik-dashboard-bundle",
+            "name": "Qlik Dashboard bundle",
+            "description": "This is a set of supported objects that will facilitate dashboard creation in Qlik Sense. These can be used in addition to the objects found under \"Charts\".\n\nFor limitations and support conditions, see the documentation."
+          },
+          "installer": "QlikExtensionBundler",
+          "folder": "_dashboard-bundle"
+        }
+      },
+      "qChildren": []
     }
   ]
 }

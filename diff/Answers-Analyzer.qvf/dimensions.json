@@ -13,6 +13,7 @@
         "Thread Interaction Year"
       ],
       "qAlias": "Thread Interaction Year",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Year",
       "coloring": {
         "colorMapRef": "jfTrSSe",
@@ -40,6 +41,7 @@
         "Knowledgebase Name"
       ],
       "qAlias": "Knowledgebase Name",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Name",
       "coloring": {
         "colorMapRef": "085be9ca-6841-44bf-bbc0-29d20f47038b",
@@ -67,6 +69,7 @@
         "Thread Interaction Date"
       ],
       "qAlias": "Thread Interaction Date",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Date",
       "coloring": {
         "colorMapRef": "0d9eac53-2bfb-4be3-8546-f457e90b4a2c",
@@ -94,6 +97,7 @@
         "Document Last Modified"
       ],
       "qAlias": "Document Last Modified",
+      "qOrigin": "PROGRAM",
       "title": "Document Last Modified",
       "coloring": {
         "colorMapRef": "0f712982-d2c1-4faa-8689-8c263f8d32af",
@@ -121,6 +125,7 @@
         "Knowledgebase Data Source Last Sync Status"
       ],
       "qAlias": "Knowledgebase Data Source Last Sync Status",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Data Source Last Sync Status",
       "coloring": {
         "colorMapRef": "sRtQXE",
@@ -148,6 +153,7 @@
         "Thread Interaction Feedback Reviewer ID"
       ],
       "qAlias": "Thread Interaction Feedback Reviewer ID",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Feedback Reviewer ID",
       "coloring": {
         "colorMapRef": "32ab7748-c809-4869-b429-44617f2eebff",
@@ -175,6 +181,7 @@
         "Knowledgebase Data Source Connection Name"
       ],
       "qAlias": "Knowledgebase Data Source Connection Name",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Data Source Connection Name",
       "coloring": {
         "colorMapRef": "356639a0-8e17-4484-89d9-04cd52d67871",
@@ -202,6 +209,7 @@
         "Thread Interaction Week Start"
       ],
       "qAlias": "Thread Interaction Week Start",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Week Start",
       "coloring": {
         "colorMapRef": "jfTrSSe",
@@ -229,6 +237,7 @@
         "Thread Owner Name"
       ],
       "qAlias": "Thread Owner Name",
+      "qOrigin": "PROGRAM",
       "title": "Thread Owner Name",
       "coloring": {
         "colorMapRef": "jfTrSSe",
@@ -256,6 +265,7 @@
         "Assistant Name"
       ],
       "qAlias": "Assistant Name",
+      "qOrigin": "PROGRAM",
       "title": "Assistant Name",
       "coloring": {
         "colorMapRef": "3f457d7c-96d7-4a96-8650-e381d8bb1039",
@@ -283,6 +293,7 @@
         "Assistant Welcome Message"
       ],
       "qAlias": "Assistant Welcome Message",
+      "qOrigin": "PROGRAM",
       "title": "Assistant Welcome Message",
       "coloring": {
         "colorMapRef": "NcjkP",
@@ -310,6 +321,7 @@
         "Knowledgebase Data Source Last Sync Time"
       ],
       "qAlias": "Knowledgebase Data Source Last Sync Time",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Data Source Last Sync Time",
       "coloring": {
         "colorMapRef": "48a1d6fc-30b9-4863-90ff-955cb3b02296",
@@ -337,6 +349,7 @@
         "Thread Interaction Timeframe"
       ],
       "qAlias": "Thread Interaction Timeframe",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Timeframe",
       "coloring": {
         "colorMapRef": "jfTrSSe",
@@ -364,6 +377,7 @@
         "Assistant Title"
       ],
       "qAlias": "Assistant Title",
+      "qOrigin": "PROGRAM",
       "title": "Assistant Title",
       "coloring": {
         "colorMapRef": "NcjkP",
@@ -391,6 +405,7 @@
         "Thread Interaction Comment"
       ],
       "qAlias": "Thread Interaction Comment",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Comment",
       "coloring": {
         "colorMapRef": "4c8a4b75-5e26-43b8-96cf-68f74289c222",
@@ -418,6 +433,7 @@
         "Thread Interaction Updated Date"
       ],
       "qAlias": "Thread Interaction Updated Date",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Updated Date",
       "coloring": {
         "colorMapRef": "jfTrSSe",
@@ -445,6 +461,7 @@
         "Assistant ID"
       ],
       "qAlias": "Assistant ID",
+      "qOrigin": "PROGRAM",
       "title": "Assistant ID",
       "coloring": {
         "colorMapRef": "NcjkP",
@@ -472,6 +489,7 @@
         "Knowledgebase Data Source Crawl Pattern Type"
       ],
       "qAlias": "Knowledgebase Data Source Crawl Pattern Type",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Data Source Crawl Pattern Type",
       "coloring": {
         "colorMapRef": "YKNuxj",
@@ -499,6 +517,7 @@
         "Document Last Indexed"
       ],
       "qAlias": "Document Last Indexed",
+      "qOrigin": "PROGRAM",
       "title": "Document Last Indexed",
       "coloring": {
         "colorMapRef": "5129fe1d-050c-4c3e-9a85-5e9659b9b031",
@@ -526,6 +545,7 @@
         "Thread Interaction Data Source ID"
       ],
       "qAlias": "Thread Interaction Data Source ID",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Data Source ID",
       "coloring": {
         "colorMapRef": "59dc5e17-de78-4f2f-a63b-25e9a6835a49",
@@ -553,6 +573,7 @@
         "Thread Interaction Feedback Reason"
       ],
       "qAlias": "Thread Interaction Feedback Reason",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Feedback Reason",
       "coloring": {
         "colorMapRef": "5a95a665-0685-4634-9bf0-40901baa3fd4",
@@ -580,6 +601,7 @@
         "Assistant Owner Name"
       ],
       "qAlias": "Assistant Owner Name",
+      "qOrigin": "PROGRAM",
       "title": "Assistant Owner Name",
       "coloring": {
         "colorMapRef": "NcjkP",
@@ -607,6 +629,7 @@
         "Thread Interaction ID"
       ],
       "qAlias": "Thread Interaction ID",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction ID",
       "coloring": {
         "colorMapRef": "sDGyRA",
@@ -634,6 +657,7 @@
         "Thread Name"
       ],
       "qAlias": "Thread Name",
+      "qOrigin": "PROGRAM",
       "title": "Thread Name",
       "coloring": {
         "colorMapRef": "jfTrSSe",
@@ -661,6 +685,7 @@
         "Assistant Tag"
       ],
       "qAlias": "Assistant Tag",
+      "qOrigin": "PROGRAM",
       "title": "Assistant Tag",
       "coloring": {
         "colorMapRef": "NcjkP",
@@ -688,6 +713,7 @@
         "Assistant Updated By Name"
       ],
       "qAlias": "Assistant Updated By Name",
+      "qOrigin": "PROGRAM",
       "title": "Assistant Updated By Name",
       "coloring": {
         "colorMapRef": "NcjkP",
@@ -715,6 +741,7 @@
         "Knowledgebase Data Source Connection Space Type"
       ],
       "qAlias": "Knowledgebase Data Source Connection Space Type",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Data Source Connection Space Type",
       "coloring": {
         "colorMapRef": "sRtQXE",
@@ -742,6 +769,7 @@
         "Thread Updated Time"
       ],
       "qAlias": "Thread Updated Time",
+      "qOrigin": "PROGRAM",
       "title": "Thread Updated Time",
       "coloring": {
         "colorMapRef": "jfTrSSe",
@@ -769,6 +797,7 @@
         "Thread Interaction Week"
       ],
       "qAlias": "Thread Interaction Week",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Week",
       "coloring": {
         "colorMapRef": "jfTrSSe",
@@ -796,6 +825,7 @@
         "Knowledgebase Owner ID"
       ],
       "qAlias": "Knowledgebase Owner ID",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Owner ID",
       "coloring": {
         "colorMapRef": "sRtQXE",
@@ -823,6 +853,7 @@
         "Thread Interaction Day"
       ],
       "qAlias": "Thread Interaction Day",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Day",
       "coloring": {
         "colorMapRef": "88a1969d-4c39-4f76-92d0-0bcc2c54615d",
@@ -850,6 +881,7 @@
         "Thread Interaction Document ID"
       ],
       "qAlias": "Thread Interaction Document ID",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Document ID",
       "coloring": {
         "colorMapRef": "8a4f2b96-e486-4040-a5bc-507611607133",
@@ -877,6 +909,7 @@
         "Knowledgebase Data Source Folder"
       ],
       "qAlias": "Knowledgebase Data Source Folder",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Data Source Folder",
       "coloring": {
         "colorMapRef": "sRtQXE",
@@ -904,6 +937,7 @@
         "Knowledgebase Owner Name"
       ],
       "qAlias": "Knowledgebase Owner Name",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Owner Name",
       "coloring": {
         "colorMapRef": "sRtQXE",
@@ -931,6 +965,7 @@
         "Knowledgebase ID"
       ],
       "qAlias": "Knowledgebase ID",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase ID",
       "coloring": {
         "colorMapRef": "sRtQXE",
@@ -958,6 +993,7 @@
         "Assistant Owner ID"
       ],
       "qAlias": "Assistant Owner ID",
+      "qOrigin": "PROGRAM",
       "title": "Assistant Owner ID",
       "coloring": {
         "colorMapRef": "NcjkP",
@@ -985,6 +1021,7 @@
         "Knowledgebase Data Source Connection Space Name"
       ],
       "qAlias": "Knowledgebase Data Source Connection Space Name",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Data Source Connection Space Name",
       "coloring": {
         "colorMapRef": "sRtQXE",
@@ -1012,6 +1049,7 @@
         "Assistant Space Name"
       ],
       "qAlias": "Assistant Space Name",
+      "qOrigin": "PROGRAM",
       "title": "Assistant Space Name",
       "coloring": {
         "changeHash": "0.186605387374714",
@@ -1038,6 +1076,7 @@
         "Thread Interaction Has Sources"
       ],
       "qAlias": "Thread Interaction Has Sources",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Has Sources",
       "coloring": {
         "changeHash": "0.2636637533909143",
@@ -1064,6 +1103,7 @@
         "Assistant Created By User Name"
       ],
       "qAlias": "Assistant Created By User Name",
+      "qOrigin": "PROGRAM",
       "title": "Assistant Created By User Name",
       "coloring": {
         "changeHash": "0.6221690074431538",
@@ -1094,6 +1134,7 @@
         "Hour"
       ],
       "qAlias": "MonthYear / Day of Month",
+      "qOrigin": "PROGRAM",
       "title": "MonthYear / Day of Month",
       "coloring": {
         "changeHash": "0.22027918434876326",
@@ -1121,6 +1162,7 @@
         "Knowledge Base Data Source ID"
       ],
       "qAlias": "Knowledge Base Data Source ID",
+      "qOrigin": "PROGRAM",
       "title": "Knowledge Base Data Source ID",
       "coloring": {
         "changeHash": "0.120966502229505",
@@ -1147,6 +1189,7 @@
         "Knowledgebase Data Source User Name"
       ],
       "qAlias": "Knowledgebase Data Source User Name",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Data Source User Name",
       "coloring": {
         "changeHash": "0.5773795840965612",
@@ -1173,6 +1216,7 @@
         "Document Is Referenced"
       ],
       "qAlias": "Document Is Referenced",
+      "qOrigin": "PROGRAM",
       "title": "Document Is Referenced",
       "coloring": {
         "changeHash": "0.7044015992721022",
@@ -1199,6 +1243,7 @@
         "Thread Created Time"
       ],
       "qAlias": "Thread Created Time",
+      "qOrigin": "PROGRAM",
       "title": "Thread Created Time",
       "coloring": {
         "changeHash": "0.8841153387462493",
@@ -1226,6 +1271,7 @@
         "Knowledgebase Data Source Crawl Pattern"
       ],
       "qAlias": "Knowledgebase Data Source Crawl Pattern",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Data Source Crawl Pattern",
       "coloring": {
         "changeHash": "0.5968918702123531",
@@ -1252,6 +1298,7 @@
         "Knowledgebase Space Name"
       ],
       "qAlias": "Knowledgebase Space Name",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Space Name",
       "coloring": {
         "changeHash": "0.31399695134260996",
@@ -1278,6 +1325,7 @@
         "Assistant Updated Time"
       ],
       "qAlias": "Assistant Updated Time",
+      "qOrigin": "PROGRAM",
       "title": "Assistant Updated Time",
       "coloring": {
         "colorMapRef": "NcjkP",
@@ -1305,6 +1353,7 @@
         "Thread Interaction Source Last Indexed Time"
       ],
       "qAlias": "Thread Interaction Source Last Indexed Time",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Source Last Indexed Time",
       "coloring": {
         "colorMapRef": "jfTrSSe",
@@ -1332,6 +1381,7 @@
         "Assistant Description"
       ],
       "qAlias": "Assistant Description",
+      "qOrigin": "PROGRAM",
       "title": "Assistant Description",
       "coloring": {
         "colorMapRef": "NcjkP",
@@ -1359,6 +1409,7 @@
         "Thread Interaction Feedback ID"
       ],
       "qAlias": "Thread Interaction Feedback ID",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Feedback ID",
       "coloring": {
         "colorMapRef": "b1964feb-168d-4540-9152-a073a98204fd",
@@ -1386,6 +1437,7 @@
         "Knowledgebase Space Type"
       ],
       "qAlias": "Knowledgebase Space Type",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Space Type",
       "coloring": {
         "colorMapRef": "YkPLL",
@@ -1413,6 +1465,7 @@
         "Assistant Space Type"
       ],
       "qAlias": "Assistant Space Type",
+      "qOrigin": "PROGRAM",
       "title": "Assistant Space Type",
       "coloring": {
         "colorMapRef": "BBSAmK",
@@ -1440,6 +1493,7 @@
         "Thread Interaction Chunk ID"
       ],
       "qAlias": "Thread Interaction Chunk ID",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Chunk ID",
       "coloring": {
         "colorMapRef": "c3d5085b-ca12-47ee-aa5f-f07af146c919",
@@ -1467,6 +1521,7 @@
         "Document"
       ],
       "qAlias": "Document",
+      "qOrigin": "PROGRAM",
       "title": "Document",
       "coloring": {
         "colorMapRef": "NcjkP",
@@ -1494,6 +1549,7 @@
         "Thread Interaction Updated Time"
       ],
       "qAlias": "Thread Interaction Updated Time",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Updated Time",
       "coloring": {
         "colorMapRef": "jfTrSSe",
@@ -1521,6 +1577,7 @@
         "Thread ID"
       ],
       "qAlias": "Thread ID",
+      "qOrigin": "PROGRAM",
       "title": "Thread ID",
       "coloring": {
         "colorMapRef": "XHmvSr",
@@ -1548,6 +1605,7 @@
         "Thread Interaction Time"
       ],
       "qAlias": "Thread Interaction Time",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Time",
       "coloring": {
         "colorMapRef": "jfTrSSe",
@@ -1575,6 +1633,7 @@
         "Thread Interaction Answer"
       ],
       "qAlias": "Thread Interaction Answer",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Answer",
       "coloring": {
         "colorMapRef": "d33a7b3c-d9d8-4b01-9881-d27a64a5eaf4",
@@ -1602,6 +1661,7 @@
         "Knowledgebase Last Indexed Time"
       ],
       "qAlias": "Knowledgebase Last Indexed Time",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Last Indexed Time",
       "coloring": {
         "colorMapRef": "sRtQXE",
@@ -1629,6 +1689,7 @@
         "Knowledgebase Data Source Connection ID"
       ],
       "qAlias": "Knowledgebase Data Source Connection ID",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Data Source Connection ID",
       "coloring": {
         "colorMapRef": "sRtQXE",
@@ -1656,6 +1717,7 @@
         "Knowledgebase Description"
       ],
       "qAlias": "Knowledgebase Description",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Description",
       "coloring": {
         "colorMapRef": "sRtQXE",
@@ -1683,6 +1745,7 @@
         "Assistant Space ID"
       ],
       "qAlias": "Assistant Space ID",
+      "qOrigin": "PROGRAM",
       "title": "Assistant Space ID",
       "coloring": {
         "colorMapRef": "NcjkP",
@@ -1710,6 +1773,7 @@
         "Thread Interaction Question"
       ],
       "qAlias": "Thread Interaction Question",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Question",
       "coloring": {
         "colorMapRef": "jfTrSSe",
@@ -1737,6 +1801,7 @@
         "Thread Owner ID"
       ],
       "qAlias": "Thread Owner ID",
+      "qOrigin": "PROGRAM",
       "title": "Thread Owner ID",
       "coloring": {
         "colorMapRef": "jfTrSSe",
@@ -1764,6 +1829,7 @@
         "Thread Interaction Source"
       ],
       "qAlias": "Thread Interaction Source",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Source",
       "coloring": {
         "colorMapRef": "jfTrSSe",
@@ -1791,6 +1857,7 @@
         "Thread Interaction Feedback Reviewer Name"
       ],
       "qAlias": "Thread Interaction Feedback Reviewer Name",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Feedback Reviewer Name",
       "coloring": {
         "colorMapRef": "eeb5a9d0-2aab-427a-8d92-91e12d51ae86",
@@ -1818,6 +1885,7 @@
         "Thread Interaction Feedback Status"
       ],
       "qAlias": "Thread Interaction Feedback Status",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Feedback Status",
       "coloring": {
         "colorMapRef": "f3b8bb0d-3694-4c27-84cf-131e7bf94a7e",
@@ -1845,6 +1913,7 @@
         "Knowledgebase Created Time"
       ],
       "qAlias": "Knowledgebase Created Time",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Created Time",
       "coloring": {
         "colorMapRef": "sRtQXE",
@@ -1872,6 +1941,7 @@
         "Assistant Created Time"
       ],
       "qAlias": "Assistant Created Time",
+      "qOrigin": "PROGRAM",
       "title": "Assistant Created Time",
       "coloring": {
         "colorMapRef": "NcjkP",
@@ -1899,6 +1969,7 @@
         "Thread Interaction Feedback Vote"
       ],
       "qAlias": "Thread Interaction Feedback Vote",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Feedback Vote",
       "coloring": {
         "changeHash": "0.211976986279101",
@@ -1925,6 +1996,7 @@
         "Thread Interaction Month Year"
       ],
       "qAlias": "Thread Interaction Month Year",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Month Year",
       "coloring": {
         "changeHash": "0.9557344539346908",
@@ -1952,6 +2024,7 @@
         "Thread Interaction Month"
       ],
       "qAlias": "Thread Interaction Month",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Month",
       "coloring": {
         "changeHash": "0.2711301808150737",
@@ -1978,6 +2051,7 @@
         "Thread Interaction Feedback Reviewed Time"
       ],
       "qAlias": "Thread Interaction Feedback Reviewed Time",
+      "qOrigin": "PROGRAM",
       "title": "Thread Interaction Feedback Reviewed Time",
       "coloring": {
         "changeHash": "0.8534142801306903",
@@ -2005,6 +2079,7 @@
         "Knowledgebase Data Source Name"
       ],
       "qAlias": "Knowledgebase Data Source Name",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Data Source Name",
       "coloring": {
         "changeHash": "0.1001896092824821",
@@ -2032,6 +2107,7 @@
         "Knowledgebase Created By User Name"
       ],
       "qAlias": "Knowledgebase Created By User Name",
+      "qOrigin": "PROGRAM",
       "title": "Knowledgebase Created By User Name",
       "coloring": {
         "changeHash": "0.00390431009463299",
