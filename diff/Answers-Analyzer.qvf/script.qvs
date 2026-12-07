@@ -1,3 +1,19 @@
+///$tab ** LEGACY NOTICE **
+/*
+////////////////////////////////////////////////////////////////////////////////////////
+  LEGACY APPLICATION
+
+  The Answers Analyzer covers ONLY the legacy Qlik Answers knowledgebases and
+  assistants on unstructured data.
+
+  For the current generation of Qlik Answers knowledgebases and assistants
+  (structured and unstructured), or for the Qlik MCP server, use the AI Analyzer:
+      https://github.com/qlik-oss/qlik-cloud-ai-analyzer
+
+  Do not use this application for new monitoring deployments.
+////////////////////////////////////////////////////////////////////////////////////////
+*/
+TRACE LEGACY NOTICE: This app covers only legacy Qlik Answers knowledgebases and assistants on unstructured data. For current Qlik Answers or the Qlik MCP server use the AI Analyzer - https://github.com/qlik-oss/qlik-cloud-ai-analyzer;
 ///$tab **Configuration **
 TRACE Configuration;
 
@@ -2820,7 +2836,7 @@ SET comp			=;
 LET vTenants 		= 0;
 
 SET app_name			= 'Answers Analyzer';
-SET app_version			= '1.1.0';
+SET app_version			= '1.2.0';
 SET app_schema_version	= 'sv_1.0.0';
 LET comp 				= ComputerName(); 
 LET engine_ver 			= PurgeChar(EngineVersion(),Chr(39)); 

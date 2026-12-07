@@ -1,12 +1,14 @@
+> [!CAUTION]
+> **The Answers Analyzer is deprecated.** Use the [AI Analyzer](https://github.com/qlik-oss/qlik-cloud-ai-analyzer) instead.
+>
+> This application only covers the legacy unstructured assistants for Qlik Cloud. The AI Analyzer covers the current
+> generation of Qlik Answers (structured and unstructured knowledgebases and assistants) and Qlik MCP server.
+> Existing installations can continue to be updated. If you still need it on a new tenant, install it manually.
+
 > [!IMPORTANT]
 > This project is _community supported_. This means that you should not contact
 > Qlik Support for help with these apps. See below for additional information
 > on how to raise issues on this repository to ask for help.
-
-> [!WARNING]
-> This application is built for the legacy unstructured assistants for Qlik Cloud.
-> For the current generation of Qlik Answers (structured and unstructured) knowledgebases and assistants, or for
-> Qlik MCP server, please migrate to the [AI Analyzer](https://github.com/qlik-oss/qlik-cloud-ai-analyzer).
 
 # Qlik Cloud Answers Analyzer
 
